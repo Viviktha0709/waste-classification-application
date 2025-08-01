@@ -1,17 +1,10 @@
-# Real-Time Trash Classification App
-![Status](https://img.shields.io/badge/status-complete-brightgreen)
-![Model](https://img.shields.io/badge/model-YOLOv8-blue)
-![mAP@0.5](https://img.shields.io/badge/mAP@0.5-85.2%25-success)
-![Streamlit](https://img.shields.io/badge/UI-Streamlit-orange)
-![License](https://img.shields.io/badge/license-MIT-blue)
+# Real-Time Waste Classification Application
 
-A web-based app that uses a fine-tuned YOLOv8 object detection model to classify waste into **recyclable** and **non-recyclable** categories in real-time from a webcam or uploaded images.
-
-![Demo](assets/demo.gif)
+A web-based app that uses a fine-tuned YOLO11 object detection model to classify waste into **recyclable** and **non-recyclable** categories in real-time and/or uploaded images.
 
 ## Features
 
--  Real-time classification using YOLOv8
+-  Real-time classification using YOLO11
 -  Trained on the 60-category [TACO dataset](https://tacodataset.org/)
 -  Image augmentation to handle class imbalance
 -  Achieved **85.2% mAP@0.5** during validation
@@ -24,7 +17,7 @@ A web-based app that uses a fine-tuned YOLOv8 object detection model to classify
 
 The YOLOv8 model was fine-tuned using the TACO dataset with help from [RoboFlow](https://roboflow.com/). Training was done in Google Colab.
 
- See: [`yolov8_training.ipynb`](yolov8_training.ipynb)
+ See: [`train_yolo11_object_detection_on_custom_dataset.ipynb`](train_yolo11_object_detection_on_custom_dataset.ipynb)
 
 ###  Key Training Details
 - Architecture: YOLOv8n (Ultralytics)
